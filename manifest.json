@@ -1,0 +1,31 @@
+{
+  "name": "Made in 🇮🇳",
+  "short_name": "Made in India",
+  "description": "A simple local audio and video player with playlist support.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#1a1a1a",
+  "theme_color": "#4a90e2",
+  "lang": "en",
+  "categories": [
+    "music",
+    "video",
+    "entertainment"
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
